@@ -156,3 +156,5 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 
 - [keycloak/keycloak#55147](https://github.com/keycloak/keycloak/pull/55147) ![stars](https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars&color=yellow) — Record admin events for organization identity provider links
+
+- [QwikDev/qwik#9631](https://github.com/QwikDev/qwik/pull/9631) ![stars](https://img.shields.io/github/stars/QwikDev/qwik?style=flat-square&label=stars&color=yellow) — fix(ssr): skip constant wrapped signals in segment subscriptions
