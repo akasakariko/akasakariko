@@ -16,6 +16,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [JuliaLang/julia#64814](https://github.com/JuliaLang/julia/pull/64814) ![stars](https://img.shields.io/github/stars/JuliaLang/julia?style=flat-square&label=stars&color=yellow) — lowering: Avoid repeated property access in updating assignments
 
+- [WebAssembly/binaryen#9432](https://github.com/WebAssembly/binaryen/pull/9432) ![stars](https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=stars&color=yellow) — [SpillPointers] Spill operand stack pointers across calls
+
 - [dotnet/runtime#136963](https://github.com/dotnet/runtime/pull/136963) ![stars](https://img.shields.io/github/stars/dotnet/runtime?style=flat-square&label=stars&color=yellow) — Fix Zip64 data descriptors on non-seekable streams
 
 - [dotnet/roslyn#86486](https://github.com/dotnet/roslyn/pull/86486) ![stars](https://img.shields.io/github/stars/dotnet/roslyn?style=flat-square&label=stars&color=yellow) — Report CS4007 for restricted types used across await with runtime async
@@ -62,6 +64,10 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [keycloak/keycloak#54837](https://github.com/keycloak/keycloak/pull/54837) ![stars](https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars&color=yellow) — Apply Trust Email when the IdP e-mail differs only in case
 
+- [keycloak/keycloak#55147](https://github.com/keycloak/keycloak/pull/55147) ![stars](https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars&color=yellow) — Record admin events for organization identity provider links
+
+- [renovatebot/renovate#47357](https://github.com/renovatebot/renovate/pull/47357) ![stars](https://img.shields.io/github/stars/renovatebot/renovate?style=flat-square&label=stars&color=yellow) — fix(npm): use nested lockfile entry for nested overrides
+
 - [symfony/symfony#67783](https://github.com/symfony/symfony/pull/67783) ![stars](https://img.shields.io/github/stars/symfony/symfony?style=flat-square&label=stars&color=yellow) — [HttpClient] Record the Content-Length of the redacted response body
 
 - [woocommerce/woocommerce#70687](https://github.com/woocommerce/woocommerce/pull/70687) ![stars](https://img.shields.io/github/stars/woocommerce/woocommerce?style=flat-square&label=stars&color=yellow) — Fix checkout fields whose pattern only PHP can compile
@@ -79,6 +85,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [apache/druid#20837](https://github.com/apache/druid/pull/20837) ![stars](https://img.shields.io/github/stars/apache/druid?style=flat-square&label=stars&color=yellow) — fix: Avoid duplicate aggregators when reusing T-Digest sketches
 
 - [apache/druid#20867](https://github.com/apache/druid/pull/20867) ![stars](https://img.shields.io/github/stars/apache/druid?style=flat-square&label=stars&color=yellow) — fix: complete cancelled tasks after failed worker assignment
+
+- [psycopg/psycopg#1470](https://github.com/psycopg/psycopg/pull/1470) ![stars](https://img.shields.io/github/stars/psycopg/psycopg?style=flat-square&label=stars&color=yellow) — fix: allow dumping nested empty lists as arrays in binary format
 
 - [dolthub/go-mysql-server#4135](https://github.com/dolthub/go-mysql-server/pull/4135) ![stars](https://img.shields.io/github/stars/dolthub/go-mysql-server?style=flat-square&label=stars&color=yellow) — Fix MIN and MAX nullability in CREATE TABLE AS SELECT
 
@@ -124,6 +132,10 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [QwikDev/qwik#9109](https://github.com/QwikDev/qwik/pull/9109) ![stars](https://img.shields.io/github/stars/QwikDev/qwik?style=flat-square&label=stars&color=yellow) — test(core): cover client-only computed resume captures
 
+- [QwikDev/qwik#9631](https://github.com/QwikDev/qwik/pull/9631) ![stars](https://img.shields.io/github/stars/QwikDev/qwik?style=flat-square&label=stars&color=yellow) — fix(ssr): skip constant wrapped signals in segment subscriptions
+
+- [QwikDev/qwik#9630](https://github.com/QwikDev/qwik/pull/9630) ![stars](https://img.shields.io/github/stars/QwikDev/qwik?style=flat-square&label=stars&color=yellow) — fix(core): clean up pending tasks when tracked values change
+
 - [TriliumNext/Trilium#12486](https://github.com/TriliumNext/Trilium/pull/12486) ![stars](https://img.shields.io/github/stars/TriliumNext/Trilium?style=flat-square&label=stars&color=yellow) — fix(note-menu): rebuild on view mode changes (closes #12319)
 
 - [misskey-dev/misskey#18086](https://github.com/misskey-dev/misskey/pull/18086) ![stars](https://img.shields.io/github/stars/misskey-dev/misskey?style=flat-square&label=stars&color=yellow) — fix(backend): withReplies: false のローカルタイムラインのストリーミングに返信が含まれる問題を修正
@@ -140,21 +152,14 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [googleapis/google-cloud-rust#7279](https://github.com/googleapis/google-cloud-rust/pull/7279) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(auth): accept IAP issuer when verifying id tokens
 
+- [googleapis/google-cloud-rust#7328](https://github.com/googleapis/google-cloud-rust/pull/7328) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(wkt): accept ProtoJSON Base64 variants
+
 - [mozilla/glean_parser#890](https://github.com/mozilla/glean_parser/pull/890) ![stars](https://img.shields.io/github/stars/mozilla/glean_parser?style=flat-square&label=stars&color=yellow) — Bug 1929903: Preserve object property names in Rust JSON
 
 - [getkin/kin-openapi#1409](https://github.com/getkin/kin-openapi/pull/1409) ![stars](https://img.shields.io/github/stars/getkin/kin-openapi?style=flat-square&label=stars&color=yellow) — openapi3: keep component content when internalizing a ref to a file
 
+- [klauspost/compress#1292](https://github.com/klauspost/compress/pull/1292) ![stars](https://img.shields.io/github/stars/klauspost/compress?style=flat-square&label=stars&color=yellow) — zstd: avoid shard copies when resetting small dictionary blocks
+
 - [feathersjs/feathers#3705](https://github.com/feathersjs/feathers/pull/3705) ![stars](https://img.shields.io/github/stars/feathersjs/feathers?style=flat-square&label=stars&color=yellow) — fix(schema): recheck external dispatch after resolving
 
 - [tokio-rs/axum#3890](https://github.com/tokio-rs/axum/pull/3890) ![stars](https://img.shields.io/github/stars/tokio-rs/axum?style=flat-square&label=stars&color=yellow) — docs: fix route_service example for Body API
-
-- [klauspost/compress#1292](https://github.com/klauspost/compress/pull/1292) ![stars](https://img.shields.io/github/stars/klauspost/compress?style=flat-square&label=stars&color=yellow) — zstd: avoid shard copies when resetting small dictionary blocks
-- 
-- [googleapis/google-cloud-rust#7328](https://github.com/googleapis/google-cloud-rust/pull/7328) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(wkt): accept ProtoJSON Base64 variants
-
-- [psycopg/psycopg#1470](https://github.com/psycopg/psycopg/pull/1470) ![stars](https://img.shields.io/github/stars/psycopg/psycopg?style=flat-square&label=stars&color=yellow) — fix: allow dumping nested empty lists as arrays in binary format
-
-
-- [keycloak/keycloak#55147](https://github.com/keycloak/keycloak/pull/55147) ![stars](https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars&color=yellow) — Record admin events for organization identity provider links
-
-- [QwikDev/qwik#9631](https://github.com/QwikDev/qwik/pull/9631) ![stars](https://img.shields.io/github/stars/QwikDev/qwik?style=flat-square&label=stars&color=yellow) — fix(ssr): skip constant wrapped signals in segment subscriptions
