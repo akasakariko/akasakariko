@@ -15,6 +15,7 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [llvm/llvm-project#238619](https://github.com/llvm/llvm-project/pull/238619) ![stars](https://img.shields.io/github/stars/llvm/llvm-project?style=flat-square&label=stars&color=yellow) — [clang-format] Avoid spurious blank lines after configured macros
 
 - [JuliaLang/julia#64814](https://github.com/JuliaLang/julia/pull/64814) ![stars](https://img.shields.io/github/stars/JuliaLang/julia?style=flat-square&label=stars&color=yellow) — lowering: Avoid repeated property access in updating assignments
+- [JuliaLang/julia#65350](https://github.com/JuliaLang/julia/pull/65350) ![stars](https://img.shields.io/github/stars/JuliaLang/julia?style=flat-square&label=stars&color=yellow) — Compiler: Honor invoke targets during semi-concrete evaluation
 
 - [WebAssembly/binaryen#9432](https://github.com/WebAssembly/binaryen/pull/9432) ![stars](https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=stars&color=yellow) — [SpillPointers] Spill operand stack pointers across calls
 
@@ -155,6 +156,7 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [googleapis/google-cloud-rust#7279](https://github.com/googleapis/google-cloud-rust/pull/7279) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(auth): accept IAP issuer when verifying id tokens
 
 - [googleapis/google-cloud-rust#7328](https://github.com/googleapis/google-cloud-rust/pull/7328) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(wkt): accept ProtoJSON Base64 variants
+- [googleapis/google-cloud-rust#7549](https://github.com/googleapis/google-cloud-rust/pull/7549) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(bigquery-derive): reject ambiguous attributes
 
 - [mozilla/glean_parser#890](https://github.com/mozilla/glean_parser/pull/890) ![stars](https://img.shields.io/github/stars/mozilla/glean_parser?style=flat-square&label=stars&color=yellow) — Bug 1929903: Preserve object property names in Rust JSON
 
