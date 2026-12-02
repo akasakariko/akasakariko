@@ -92,6 +92,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [valkey-io/valkey#4913](https://github.com/valkey-io/valkey/pull/4913) ![stars](https://img.shields.io/github/stars/valkey-io/valkey?style=flat-square&label=stars&color=yellow) — Expire stale Sentinel primary-down reports before quorum checks
 
+- [cockroachdb/pebble#6270](https://github.com/cockroachdb/pebble/pull/6270) ![stars](https://img.shields.io/github/stars/cockroachdb/pebble?style=flat-square&label=stars&color=yellow) — checkpoint: flush buffered WAL records before copying WALs
+
 - [microsoft/onnxruntime#33321](https://github.com/microsoft/onnxruntime/pull/33321) ![stars](https://img.shields.io/github/stars/microsoft/onnxruntime?style=flat-square&label=stars&color=yellow) — Simplify 1DS shutdown ordering around the Env singleton
 
 - [influxdata/telegraf#20071](https://github.com/influxdata/telegraf/pull/20071) ![stars](https://img.shields.io/github/stars/influxdata/telegraf?style=flat-square&label=stars&color=yellow) — fix(outputs.stackdriver): Do not mutate metrics in sendBatch
