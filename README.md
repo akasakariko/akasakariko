@@ -59,6 +59,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [cypress-io/cypress#35262](https://github.com/cypress-io/cypress/pull/35262) ![stars](https://img.shields.io/github/stars/cypress-io/cypress?style=flat-square&label=stars&color=yellow) — fix: avoid browser blocked ports for the runner server
 
+- [video-dev/hls.js#8140](https://github.com/video-dev/hls.js/pull/8140) ![stars](https://img.shields.io/github/stars/video-dev/hls.js?style=flat-square&label=stars&color=yellow) — Fix main thread freeze with large EXT-X-DISCONTINUITY-SEQUENCE values
+
 - [jgm/pandoc#12055](https://github.com/jgm/pandoc/pull/12055) ![stars](https://img.shields.io/github/stars/jgm/pandoc?style=flat-square&label=stars&color=yellow) — LaTeX reader: fix duplicated text after a control space at line end
 
 - [keycloak/keycloak#54535](https://github.com/keycloak/keycloak/pull/54535) ![stars](https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars&color=yellow) — Reject empty SCIM group members on PUT
