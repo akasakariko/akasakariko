@@ -73,6 +73,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [symfony/symfony#67783](https://github.com/symfony/symfony/pull/67783) ![stars](https://img.shields.io/github/stars/symfony/symfony?style=flat-square&label=stars&color=yellow) — [HttpClient] Record the Content-Length of the redacted response body
 
+- [FasterXML/jackson-core#1850](https://github.com/FasterXML/jackson-core/pull/1850) ![stars](https://img.shields.io/github/stars/FasterXML/jackson-core?style=flat-square&label=stars&color=yellow) — Fix #1849: terminate non-blocking keyword token before '[' or '{'
+
 - [woocommerce/woocommerce#70687](https://github.com/woocommerce/woocommerce/pull/70687) ![stars](https://img.shields.io/github/stars/woocommerce/woocommerce?style=flat-square&label=stars&color=yellow) — Fix checkout fields whose pattern only PHP can compile
 
 - [nim-lang/Nim#26672](https://github.com/nim-lang/Nim/pull/26672) ![stars](https://img.shields.io/github/stars/nim-lang/Nim?style=flat-square&label=stars&color=yellow) — fixes #26656; JS backend: use Math.imul for 32-bit unsigned multiplication
@@ -167,5 +169,7 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [klauspost/compress#1292](https://github.com/klauspost/compress/pull/1292) ![stars](https://img.shields.io/github/stars/klauspost/compress?style=flat-square&label=stars&color=yellow) — zstd: avoid shard copies when resetting small dictionary blocks
 
 - [feathersjs/feathers#3705](https://github.com/feathersjs/feathers/pull/3705) ![stars](https://img.shields.io/github/stars/feathersjs/feathers?style=flat-square&label=stars&color=yellow) — fix(schema): recheck external dispatch after resolving
+
+- [feathersjs/feathers#3710](https://github.com/feathersjs/feathers/pull/3710) ![stars](https://img.shields.io/github/stars/feathersjs/feathers?style=flat-square&label=stars&color=yellow) — fix(generators): add targeted pnpm build approval for sqlite3 and esbuild
 
 - [tokio-rs/axum#3890](https://github.com/tokio-rs/axum/pull/3890) ![stars](https://img.shields.io/github/stars/tokio-rs/axum?style=flat-square&label=stars&color=yellow) — docs: fix route_service example for Body API
