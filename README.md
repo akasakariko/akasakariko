@@ -8,6 +8,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [kubernetes/kubernetes#142583](https://github.com/kubernetes/kubernetes/pull/142583) ![stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=flat-square&label=stars&color=yellow) — Use public field paths in kube-proxy configuration validation
 
+- [kubernetes/kubernetes#144018](https://github.com/kubernetes/kubernetes/pull/144018) ![stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=flat-square&label=stars&color=yellow) — Fix preemption during irreversible volume binding
+
 - [react/react#37764](https://github.com/react/react/pull/37764) ![stars](https://img.shields.io/github/stars/react/react?style=flat-square&label=stars&color=yellow) — [compiler] Fix refs false positive for IntersectionObserver callbacks
 
 - [llvm/llvm-project#233414](https://github.com/llvm/llvm-project/pull/233414) ![stars](https://img.shields.io/github/stars/llvm/llvm-project?style=flat-square&label=stars&color=yellow) — [clang-format] Prevent line comment continuation across formatting-disabled boundary
@@ -69,11 +71,11 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [keycloak/keycloak#55147](https://github.com/keycloak/keycloak/pull/55147) ![stars](https://img.shields.io/github/stars/keycloak/keycloak?style=flat-square&label=stars&color=yellow) — Record admin events for organization identity provider links
 
+- [FasterXML/jackson-core#1850](https://github.com/FasterXML/jackson-core/pull/1850) ![stars](https://img.shields.io/github/stars/FasterXML/jackson-core?style=flat-square&label=stars&color=yellow) — Fix #1849: terminate non-blocking keyword token before '[' or '{'
+
 - [renovatebot/renovate#47357](https://github.com/renovatebot/renovate/pull/47357) ![stars](https://img.shields.io/github/stars/renovatebot/renovate?style=flat-square&label=stars&color=yellow) — fix(npm): use nested lockfile entry for nested overrides
 
 - [symfony/symfony#67783](https://github.com/symfony/symfony/pull/67783) ![stars](https://img.shields.io/github/stars/symfony/symfony?style=flat-square&label=stars&color=yellow) — [HttpClient] Record the Content-Length of the redacted response body
-
-- [FasterXML/jackson-core#1850](https://github.com/FasterXML/jackson-core/pull/1850) ![stars](https://img.shields.io/github/stars/FasterXML/jackson-core?style=flat-square&label=stars&color=yellow) — Fix #1849: terminate non-blocking keyword token before '[' or '{'
 
 - [woocommerce/woocommerce#70687](https://github.com/woocommerce/woocommerce/pull/70687) ![stars](https://img.shields.io/github/stars/woocommerce/woocommerce?style=flat-square&label=stars&color=yellow) — Fix checkout fields whose pattern only PHP can compile
 
