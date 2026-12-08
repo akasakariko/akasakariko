@@ -35,6 +35,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [mozilla/D333957](https://phabricator.services.mozilla.com/D333957) ![stars](https://img.shields.io/github/stars/mozilla-firefox/firefox?style=flat-square&label=stars&color=yellow) — Bug 1965481: Normalize Glean RuntimeObject serialization by omitting null and empty array members
 
+- [mozilla/D338979](https://phabricator.services.mozilla.com/D338979) ![stars](https://img.shields.io/github/stars/mozilla-firefox/firefox?style=flat-square&label=stars&color=yellow) — Bug 1929903: Preserve object property names in generated Glean bindings
+
 - [moby/moby#54011](https://github.com/moby/moby/pull/54011) ![stars](https://img.shields.io/github/stars/moby/moby?style=flat-square&label=stars&color=yellow) — bridge: batch firewall updates for published ports
 
 - [moby/moby#54045](https://github.com/moby/moby/pull/54045) ![stars](https://img.shields.io/github/stars/moby/moby?style=flat-square&label=stars&color=yellow) — libnetwork: isolate TestDNSOptions from host DNS options
