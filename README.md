@@ -57,6 +57,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [cloudflare/quiche#2804](https://github.com/cloudflare/quiche/pull/2804) ![stars](https://img.shields.io/github/stars/cloudflare/quiche?style=flat-square&label=stars&color=yellow) — stream: keep a pending FIN schedulable after data is acknowledged
 
+- [apache/trafficserver#14175](https://github.com/apache/trafficserver/pull/14175) ![stars](https://img.shields.io/github/stars/apache/trafficserver?style=flat-square&label=stars&color=yellow) — Avoid double close of request transform VC
+
 - [rclone/rclone#10230](https://github.com/rclone/rclone/pull/10230) ![stars](https://img.shields.io/github/stars/rclone/rclone?style=flat-square&label=stars&color=yellow) — compress: fix default level hanging zstd and disabling gzip compression
 
 - [cypress-io/cypress#35262](https://github.com/cypress-io/cypress/pull/35262) ![stars](https://img.shields.io/github/stars/cypress-io/cypress?style=flat-square&label=stars&color=yellow) — fix: avoid browser blocked ports for the runner server
