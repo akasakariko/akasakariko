@@ -99,6 +99,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [apache/druid#20867](https://github.com/apache/druid/pull/20867) ![stars](https://img.shields.io/github/stars/apache/druid?style=flat-square&label=stars&color=yellow) — fix: complete cancelled tasks after failed worker assignment
 
+- [temporalio/temporal#12768](https://github.com/temporalio/temporal/pull/12768) ![stars](https://img.shields.io/github/stars/temporalio/temporal?style=flat-square&label=stars&color=yellow) — Fix dynamic config subscription callback ordering
+
 - [psycopg/psycopg#1470](https://github.com/psycopg/psycopg/pull/1470) ![stars](https://img.shields.io/github/stars/psycopg/psycopg?style=flat-square&label=stars&color=yellow) — fix: allow dumping nested empty lists as arrays in binary format
 
 - [dolthub/go-mysql-server#4135](https://github.com/dolthub/go-mysql-server/pull/4135) ![stars](https://img.shields.io/github/stars/dolthub/go-mysql-server?style=flat-square&label=stars&color=yellow) — Fix MIN and MAX nullability in CREATE TABLE AS SELECT
