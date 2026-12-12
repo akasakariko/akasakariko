@@ -50,6 +50,7 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [vim/vim#22054](https://github.com/vim/vim/pull/22054) ![stars](https://img.shields.io/github/stars/vim/vim?style=flat-square&label=stars&color=yellow) — Recompute window positions in winframe_remove() for non-leaf altframes
 
 - [libuv/libuv#5370](https://github.com/libuv/libuv/pull/5370) ![stars](https://img.shields.io/github/stars/libuv/libuv?style=flat-square&label=stars&color=yellow) — darwin: add LaunchServices process title opt-out
+- [libuv/libuv#5377](https://github.com/libuv/libuv/pull/5377) ![stars](https://img.shields.io/github/stars/libuv/libuv?style=flat-square&label=stars&color=yellow) — linux: honor the smallest cgroup v2 CPU quota
 
 - [hyperium/hyper#4222](https://github.com/hyperium/hyper/pull/4222) ![stars](https://img.shields.io/github/stars/hyperium/hyper?style=flat-square&label=stars&color=yellow) — fix(http1): drain client dispatch receiver on connection shutdown
 
