@@ -21,6 +21,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [WebAssembly/binaryen#9432](https://github.com/WebAssembly/binaryen/pull/9432) ![stars](https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=stars&color=yellow) — [SpillPointers] Spill operand stack pointers across calls
 
+- [WebAssembly/binaryen#9470](https://github.com/WebAssembly/binaryen/pull/9470) ![stars](https://img.shields.io/github/stars/WebAssembly/binaryen?style=flat-square&label=stars&color=yellow) — Remove redundant br_if to the end of its own block
+
 - [dotnet/runtime#136963](https://github.com/dotnet/runtime/pull/136963) ![stars](https://img.shields.io/github/stars/dotnet/runtime?style=flat-square&label=stars&color=yellow) — Fix Zip64 data descriptors on non-seekable streams
 
 - [dotnet/roslyn#86486](https://github.com/dotnet/roslyn/pull/86486) ![stars](https://img.shields.io/github/stars/dotnet/roslyn?style=flat-square&label=stars&color=yellow) — Report CS4007 for restricted types used across await with runtime async
@@ -64,6 +66,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [cloudflare/quiche#2804](https://github.com/cloudflare/quiche/pull/2804) ![stars](https://img.shields.io/github/stars/cloudflare/quiche?style=flat-square&label=stars&color=yellow) — stream: keep a pending FIN schedulable after data is acknowledged
 
 - [apache/trafficserver#14175](https://github.com/apache/trafficserver/pull/14175) ![stars](https://img.shields.io/github/stars/apache/trafficserver?style=flat-square&label=stars&color=yellow) — Avoid double close of request transform VC
+
+- [apache/trafficserver#14361](https://github.com/apache/trafficserver/pull/14361) ![stars](https://img.shields.io/github/stars/apache/trafficserver?style=flat-square&label=stars&color=yellow) — Match cache and network event payload types
 
 - [apache/camel#31815](https://github.com/apache/camel/pull/31815) ![stars](https://img.shields.io/github/stars/apache/camel?style=flat-square&label=stars&color=yellow) — CAMEL-28266: camel-tahu Edge Node endpoint without deviceIds fails with NPE
 
