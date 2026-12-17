@@ -10,11 +10,15 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [kubernetes/kubernetes#144018](https://github.com/kubernetes/kubernetes/pull/144018) ![stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=flat-square&label=stars&color=yellow) — Fix preemption during irreversible volume binding
 
+- [kubernetes/kubernetes#144055](https://github.com/kubernetes/kubernetes/pull/144055) ![stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=flat-square&label=stars&color=yellow) — kubelet: Restore HTTP/2 ALPN with client CA reloading
+
 - [react/react#37764](https://github.com/react/react/pull/37764) ![stars](https://img.shields.io/github/stars/react/react?style=flat-square&label=stars&color=yellow) — [compiler] Fix refs false positive for IntersectionObserver callbacks
 
 - [llvm/llvm-project#233414](https://github.com/llvm/llvm-project/pull/233414) ![stars](https://img.shields.io/github/stars/llvm/llvm-project?style=flat-square&label=stars&color=yellow) — [clang-format] Prevent line comment continuation across formatting-disabled boundary
 
 - [llvm/llvm-project#238619](https://github.com/llvm/llvm-project/pull/238619) ![stars](https://img.shields.io/github/stars/llvm/llvm-project?style=flat-square&label=stars&color=yellow) — [clang-format] Avoid spurious blank lines after configured macros
+
+- [llvm/llvm-project#241067](https://github.com/llvm/llvm-project/pull/241067) ![stars](https://img.shields.io/github/stars/llvm/llvm-project?style=flat-square&label=stars&color=yellow) — [DFAJumpThreading] Do not treat blocks with live-through state as determinators
 
 - [JuliaLang/julia#64814](https://github.com/JuliaLang/julia/pull/64814) ![stars](https://img.shields.io/github/stars/JuliaLang/julia?style=flat-square&label=stars&color=yellow) — lowering: Avoid repeated property access in updating assignments
 - [JuliaLang/julia#65350](https://github.com/JuliaLang/julia/pull/65350) ![stars](https://img.shields.io/github/stars/JuliaLang/julia?style=flat-square&label=stars&color=yellow) — Compiler: Honor invoke targets during semi-concrete evaluation
