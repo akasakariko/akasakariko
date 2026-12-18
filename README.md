@@ -43,6 +43,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [mozilla/D338979](https://phabricator.services.mozilla.com/D338979) ![stars](https://img.shields.io/github/stars/mozilla-firefox/firefox?style=flat-square&label=stars&color=yellow) — Bug 1929903: Preserve object property names in generated Glean bindings
 
+- [mozilla/D349458](https://phabricator.services.mozilla.com/D349458) ![stars](https://img.shields.io/github/stars/mozilla-firefox/firefox?style=flat-square&label=stars&color=yellow) — Bug 2084358: Make Glean OHTTP ping upload testing reusable
+
 - [moby/moby#54011](https://github.com/moby/moby/pull/54011) ![stars](https://img.shields.io/github/stars/moby/moby?style=flat-square&label=stars&color=yellow) — bridge: batch firewall updates for published ports
 
 - [moby/moby#54045](https://github.com/moby/moby/pull/54045) ![stars](https://img.shields.io/github/stars/moby/moby?style=flat-square&label=stars&color=yellow) — libnetwork: isolate TestDNSOptions from host DNS options
@@ -140,6 +142,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [nushell/nushell#19337](https://github.com/nushell/nushell/pull/19337) ![stars](https://img.shields.io/github/stars/nushell/nushell?style=flat-square&label=stars&color=yellow) — Reset stale REPL interrupts before running a new command
 
 - [nushell/nushell#19347](https://github.com/nushell/nushell/pull/19347) ![stars](https://img.shields.io/github/stars/nushell/nushell?style=flat-square&label=stars&color=yellow) — Fix fuzzy argument completion for resolved commands
+
+- [sveltejs/svelte#18820](https://github.com/sveltejs/svelte/pull/18820) ![stars](https://img.shields.io/github/stars/sveltejs/svelte?style=flat-square&label=stars&color=yellow) — fix: allow overriding non-configurable props during SSR
 
 - [sveltejs/kit#17106](https://github.com/sveltejs/kit/pull/17106) ![stars](https://img.shields.io/github/stars/sveltejs/kit?style=flat-square&label=stars&color=yellow) — fix: follow HTTP redirects after enhanced form submissions
 
