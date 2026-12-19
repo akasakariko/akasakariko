@@ -187,6 +187,7 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [googleapis/google-cloud-rust#7328](https://github.com/googleapis/google-cloud-rust/pull/7328) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(wkt): accept ProtoJSON Base64 variants
 - [googleapis/google-cloud-rust#7549](https://github.com/googleapis/google-cloud-rust/pull/7549) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(bigquery-derive): reject ambiguous attributes
+- [googleapis/google-cloud-rust#7528](https://github.com/googleapis/google-cloud-rust/pull/7528) ![stars](https://img.shields.io/github/stars/googleapis/google-cloud-rust?style=flat-square&label=stars&color=yellow) — fix(storage): drop persisted prefix on partial buffered upload resume
 
 - [mozilla/glean_parser#890](https://github.com/mozilla/glean_parser/pull/890) ![stars](https://img.shields.io/github/stars/mozilla/glean_parser?style=flat-square&label=stars&color=yellow) — Bug 1929903: Preserve object property names in Rust JSON
 
