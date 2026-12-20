@@ -69,6 +69,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 
 - [hyperium/hyper-util#346](https://github.com/hyperium/hyper-util/pull/346) ![stars](https://img.shields.io/github/stars/hyperium/hyper-util?style=flat-square&label=stars&color=yellow) — fix(client): respect local address family when happy eyeballs is disabled
 
+- [actix/actix-web#4238](https://github.com/actix/actix-web/pull/4238) ![stars](https://img.shields.io/github/stars/actix/actix-web?style=flat-square&label=stars&color=yellow) — fix(files): apply path_filter to directory listings
+
 - [cloudflare/quiche#2804](https://github.com/cloudflare/quiche/pull/2804) ![stars](https://img.shields.io/github/stars/cloudflare/quiche?style=flat-square&label=stars&color=yellow) — stream: keep a pending FIN schedulable after data is acknowledged
 
 - [apache/trafficserver#14175](https://github.com/apache/trafficserver/pull/14175) ![stars](https://img.shields.io/github/stars/apache/trafficserver?style=flat-square&label=stars&color=yellow) — Avoid double close of request transform VC
