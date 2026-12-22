@@ -78,6 +78,8 @@ My English is limited, so my PR text is polished with AI. If a project's policy 
 - [apache/trafficserver#14361](https://github.com/apache/trafficserver/pull/14361) ![stars](https://img.shields.io/github/stars/apache/trafficserver?style=flat-square&label=stars&color=yellow) — Match cache and network event payload types
 
 - [apache/zeppelin#5665](https://github.com/apache/zeppelin/pull/5665) ![stars](https://img.shields.io/github/stars/apache/zeppelin?style=flat-square&label=stars&color=yellow) — [ZEPPELIN-6644] Keep cloned notes in their folder and increment copy numbers
+- [apache/zeppelin#5664](https://github.com/apache/zeppelin/pull/5664) ![stars](https://img.shields.io/github/stars/apache/zeppelin?style=flat-square&label=stars&color=yellow) — [ZEPPELIN-6418] Preserve duplicate column values in Angular table and visualizations
+
 
 - [apache/camel#31815](https://github.com/apache/camel/pull/31815) ![stars](https://img.shields.io/github/stars/apache/camel?style=flat-square&label=stars&color=yellow) — CAMEL-28266: camel-tahu Edge Node endpoint without deviceIds fails with NPE
 
